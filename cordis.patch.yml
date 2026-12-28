@@ -1,0 +1,4 @@
+- insert:
+    - id: paw-notes
+      name: '@local/paw-notes'
+      config: {}
