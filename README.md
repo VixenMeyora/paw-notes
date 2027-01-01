@@ -33,7 +33,7 @@
 $DSH_HOME/paw-notes/workspaces/<workspaceId>.json
 ```
 
-Windows 桌面版默认是 `E:\AI\dsh-data\home\paw-notes\workspaces\`。内容是普通 JSON，可以直接备份或手工编辑。
+内容是普通 JSON，可以直接备份或手工编辑。
 
 ## 边界
 

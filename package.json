@@ -1,11 +1,11 @@
 {
   "name": "@local/paw-notes",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "type": "module",
   "description": "爪记：右侧栏的工作区笔记，攒下暂时来不及问的问题，一键填回输入框。",
   "engines": {
-    "dsh": "^0.3.0-rc.1"
+    "dsh": "^0.4.0-rc.2"
   },
   "exports": {
     ".": "./index.js",
